@@ -1,7 +1,7 @@
 class Cronstable < Formula
   desc "Job scheduler with retries, alerts, run history, and dashboards"
   homepage "https://github.com/ptweezy/cronstable"
-  version "1.2.76"
+  version "1.2.77"
   license "MIT"
 
   # Serve the signed + notarized (macOS) self-contained release binaries, so
@@ -10,21 +10,21 @@ class Cronstable < Formula
   # edit the template there, not this copy.
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/ptweezy/cronstable/releases/download/1.2.76/cronstable-macos-arm64"
-      sha256 "91247c85a020268faf0fc17b6942f32f6bec667c15c4f611775bf30ce7f1cc6c"
+      url "https://github.com/ptweezy/cronstable/releases/download/1.2.77/cronstable-macos-arm64"
+      sha256 "9d4a37189b656cdea0037e42f8d39600ac8550131b0f892973b4e09f3c875586"
     else
-      url "https://github.com/ptweezy/cronstable/releases/download/1.2.76/cronstable-macos-amd64"
-      sha256 "2ace831bfc160373b3961cbc06674ced1c46a7618b6cbbccc69187daf354a2ac"
+      url "https://github.com/ptweezy/cronstable/releases/download/1.2.77/cronstable-macos-amd64"
+      sha256 "febb566b4629087232af1cf848a1e42d0b71acf2f8d1d701848492c104357434"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/ptweezy/cronstable/releases/download/1.2.76/cronstable-linux-arm64"
-      sha256 "c79541de9834d0b8f04182a40d9c4eedf65f37b4301c9fdf66a30fffe350bc3f"
+      url "https://github.com/ptweezy/cronstable/releases/download/1.2.77/cronstable-linux-arm64"
+      sha256 "4fd8c776f519ad6f39f208c856a90d9f4421b482b9c06ed23e7df539781feed7"
     else
-      url "https://github.com/ptweezy/cronstable/releases/download/1.2.76/cronstable-linux-amd64"
-      sha256 "455bf868899ca75eefbdfc1673f41092d4dfe8fb89e6ef7f63c45e181b89d14f"
+      url "https://github.com/ptweezy/cronstable/releases/download/1.2.77/cronstable-linux-amd64"
+      sha256 "fba306ead461ec30b4e5aadf01933b7ea57675d939a11f6fcad6579830611142"
     end
   end
 
